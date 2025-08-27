@@ -1,0 +1,54 @@
+[{
+  "_id": {
+    "$oid": "68af51af9fd49d19075f2eb7"
+  },
+  "nombre": "Juan Pérez",
+  "edad": 20,
+  "carrera": "Ingeniería en Sistemas",
+  "promedio": 8.5
+},
+{
+  "_id": {
+    "$oid": "68af51af9fd49d19075f2eb8"
+  },
+  "nombre": "María Gómez",
+  "edad": 22,
+  "carrera": "Medicina",
+  "promedio": 9.2
+},
+{
+  "_id": {
+    "$oid": "68af51af9fd49d19075f2eb9"
+  },
+  "nombre": "Luis Rodríguez",
+  "edad": 21,
+  "carrera": "Derecho",
+  "promedio": 7.8
+},
+{
+  "_id": {
+    "$oid": "68af51af9fd49d19075f2eba"
+  },
+  "nombre": "Ana Martínez",
+  "edad": 23,
+  "carrera": "Arquitectura",
+  "promedio": 8.9
+},
+{
+  "_id": {
+    "$oid": "68af51af9fd49d19075f2ebb"
+  },
+  "nombre": "Carlos Sánchez",
+  "edad": 20,
+  "carrera": "Administración de Empresas",
+  "promedio": 8.3
+},
+{
+  "_id": {
+    "$oid": "68af51af9fd49d19075f2ebc"
+  },
+  "nombre": "Lucía Fernández",
+  "edad": 22,
+  "carrera": "Psicología",
+  "promedio": 9
+}]
